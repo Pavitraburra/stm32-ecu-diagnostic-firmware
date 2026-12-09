@@ -1,3 +1,4 @@
+/* STM32F411RE BAREMETAL FIRMWARE*/
 #include <stdint.h>
 #include <stdio.h>
 #include <stdlib.h>
